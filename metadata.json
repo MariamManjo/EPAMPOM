@@ -1,0 +1,6 @@
+{
+  "name": "EPAM Inside",
+  "description": "Voice-first 3D first-person architectural quiz game for three presenters at an EPAM event in Tbilisi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
